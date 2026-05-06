@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kanchana 👋
 
-<!--
-**mkanchana1412-cpu/mkanchana1412-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Developer | Full Stack Developer  
+🎓 B.Tech IT Student  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Java, Python, C
+- HTML, CSS, JavaScript
+- MySQL, PostgreSQL
+- Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+### Unified Loan Intelligence System
+- Automates credit risk analysis
+- Improves loan approval speed
+
+## 📫 Connect with me
+- GitHub: https://github.com/mkanchana1412-cpu
+- LinkedIn: https://linkedin.com/in/kanchana-m-84178b316
+- LeetCode: https://leetcode.com/u/D9tWJRJfxK/
